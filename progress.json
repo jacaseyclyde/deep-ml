@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:12:41.173Z",
+  "generated_at": "2026-12-03T23:54:40.049Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-03T20:12:40.196Z",
       "language": "python",
       "lines": 61
+    },
+    "problem:1426": {
+      "kind": "problem",
+      "id": "1426",
+      "title": "Permutation Test for a Difference in Means",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1426",
+      "path": "problems/1426-permutation-test-for-a-difference-in-means",
+      "first_solved_at": "2026-12-03T23:54:39.178Z",
+      "last_pushed_at": "2026-12-03T23:54:39.178Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }

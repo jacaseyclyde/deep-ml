@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 2 problems · 0 labs · 0 math · 0 intuition
+**3** solved · 3 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Permutation Test for a Difference in Means](https://www.deep-ml.com/problems/1426) | easy | 2026-12-03 | [solution](problems/1426-permutation-test-for-a-difference-in-means) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-03 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-03 | [solution](problems/0094-implement-multi-head-attention) |
 
