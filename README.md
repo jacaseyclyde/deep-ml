@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
+**7** solved · 6 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-03 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Ranking Metrics: NDCG@k, MRR and MAP@k](https://www.deep-ml.com/problems/1408) | medium | 2026-12-04 | [solution](problems/1408-ranking-metrics-ndcg-k-mrr-and-map-k) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-03 | [solution](problems/0094-implement-multi-head-attention) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [A/B Test Sample Size and Minimum Detectable Effect](https://www.deep-ml.com/math-problems/103) | medium | 2026-12-04 | [solution](math/0103-a-b-test-sample-size-and-minimum-detectable-effect) |
 
 ---
 

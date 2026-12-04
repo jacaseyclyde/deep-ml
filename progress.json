@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:40:50.195Z",
+  "generated_at": "2026-12-04T16:53:10.963Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -78,6 +78,17 @@
       "last_pushed_at": "2026-12-04T02:40:49.499Z",
       "language": "python",
       "lines": 46
+    },
+    "math:103": {
+      "kind": "math",
+      "id": "103",
+      "title": "A/B Test Sample Size and Minimum Detectable Effect",
+      "difficulty": "medium",
+      "category": "Experiments and Causal Inference",
+      "url": "https://www.deep-ml.com/math-problems/103",
+      "path": "math/0103-a-b-test-sample-size-and-minimum-detectable-effect",
+      "first_solved_at": "2026-12-04T16:53:10.180Z",
+      "last_pushed_at": "2026-12-04T16:53:10.180Z"
     }
   }
 }
