@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:53:10.963Z",
+  "generated_at": "2026-12-04T17:10:32.190Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -89,6 +89,19 @@
       "path": "math/0103-a-b-test-sample-size-and-minimum-detectable-effect",
       "first_solved_at": "2026-12-04T16:53:10.180Z",
       "last_pushed_at": "2026-12-04T16:53:10.180Z"
+    },
+    "problem:296": {
+      "kind": "problem",
+      "id": "296",
+      "title": "Calculate Statistical Power for Experiment Design",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/296",
+      "path": "problems/0296-calculate-statistical-power-for-experiment-design",
+      "first_solved_at": "2026-12-04T17:10:30.990Z",
+      "last_pushed_at": "2026-12-04T17:10:30.990Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
