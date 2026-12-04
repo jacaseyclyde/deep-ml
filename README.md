@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**9** solved · 7 problems · 0 labs · 2 math · 0 intuition
+**10** solved · 7 problems · 0 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [A/B Test Sample Size and Minimum Detectable Effect](https://www.deep-ml.com/math-problems/103) | medium | 2026-12-04 | [solution](math/0103-a-b-test-sample-size-and-minimum-detectable-effect) |
+| [CUPED: Variance Reduction with Pre-Experiment Data](https://www.deep-ml.com/math-problems/182) | medium | 2026-12-04 | [solution](math/0182-cuped-variance-reduction-with-pre-experiment-data) |
 | [Two-Sample Tests: Pooled t, Welch, and Paired](https://www.deep-ml.com/math-problems/86) | medium | 2026-12-04 | [solution](math/0086-two-sample-tests-pooled-t-welch-and-paired) |
 
 ---

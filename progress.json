@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:39:23.644Z",
+  "generated_at": "2026-12-04T17:53:21.937Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -113,6 +113,17 @@
       "path": "math/0086-two-sample-tests-pooled-t-welch-and-paired",
       "first_solved_at": "2026-12-04T17:39:22.829Z",
       "last_pushed_at": "2026-12-04T17:39:22.829Z"
+    },
+    "math:182": {
+      "kind": "math",
+      "id": "182",
+      "title": "CUPED: Variance Reduction with Pre-Experiment Data",
+      "difficulty": "medium",
+      "category": "Experiments and Causal Inference",
+      "url": "https://www.deep-ml.com/math-problems/182",
+      "path": "math/0182-cuped-variance-reduction-with-pre-experiment-data",
+      "first_solved_at": "2026-12-04T17:53:21.049Z",
+      "last_pushed_at": "2026-12-04T17:53:21.049Z"
     }
   }
 }
