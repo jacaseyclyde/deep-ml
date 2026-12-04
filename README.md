@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
+**5** solved · 5 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Permutation Test for a Difference in Means](https://www.deep-ml.com/problems/1426) | easy | 2026-12-03 | [solution](problems/1426-permutation-test-for-a-difference-in-means) |
+| [Bayesian A/B Testing: Probability of Being Best and Expected Loss](https://www.deep-ml.com/problems/1457) | medium | 2026-12-04 | [solution](problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-12-04 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-03 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-03 | [solution](problems/0094-implement-multi-head-attention) |

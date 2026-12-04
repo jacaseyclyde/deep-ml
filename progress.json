@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:07:31.238Z",
+  "generated_at": "2026-12-04T00:50:10.703Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-12-04T00:07:30.148Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:1457": {
+      "kind": "problem",
+      "id": "1457",
+      "title": "Bayesian A/B Testing: Probability of Being Best and Expected Loss",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1457",
+      "path": "problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss",
+      "first_solved_at": "2026-12-04T00:50:09.862Z",
+      "last_pushed_at": "2026-12-04T00:50:09.862Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
