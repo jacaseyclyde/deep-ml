@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 8 problems · 0 labs · 3 math · 0 intuition
+**12** solved · 9 problems · 0 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [CUPED: Variance Reduction with Pre-Experiment Data](https://www.deep-ml.com/problems/1469) | medium | 2026-12-04 | [solution](problems/1469-cuped-variance-reduction-with-pre-experiment-data) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-03 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Ranking Metrics: NDCG@k, MRR and MAP@k](https://www.deep-ml.com/problems/1408) | medium | 2026-12-04 | [solution](problems/1408-ranking-metrics-ndcg-k-mrr-and-map-k) |
+| [A/B Test Statistical Analysis for Model Comparison](https://www.deep-ml.com/problems/269) | hard | 2026-12-04 | [solution](problems/0269-a-b-test-statistical-analysis-for-model-comparison) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-03 | [solution](problems/0094-implement-multi-head-attention) |
 
 ## Math

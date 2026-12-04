@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:29:58.247Z",
+  "generated_at": "2026-12-04T19:22:15.292Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -137,6 +137,19 @@
       "last_pushed_at": "2026-12-04T18:29:57.513Z",
       "language": "python",
       "lines": 59
+    },
+    "problem:269": {
+      "kind": "problem",
+      "id": "269",
+      "title": "A/B Test Statistical Analysis for Model Comparison",
+      "difficulty": "hard",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/269",
+      "path": "problems/0269-a-b-test-statistical-analysis-for-model-comparison",
+      "first_solved_at": "2026-12-04T19:22:14.435Z",
+      "last_pushed_at": "2026-12-04T19:22:14.435Z",
+      "language": "python",
+      "lines": 85
     }
   }
 }
