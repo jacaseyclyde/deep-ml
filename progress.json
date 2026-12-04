@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:53:21.937Z",
+  "generated_at": "2026-12-04T18:29:58.247Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -124,6 +124,19 @@
       "path": "math/0182-cuped-variance-reduction-with-pre-experiment-data",
       "first_solved_at": "2026-12-04T17:53:21.049Z",
       "last_pushed_at": "2026-12-04T17:53:21.049Z"
+    },
+    "problem:1469": {
+      "kind": "problem",
+      "id": "1469",
+      "title": "CUPED: Variance Reduction with Pre-Experiment Data",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1469",
+      "path": "problems/1469-cuped-variance-reduction-with-pre-experiment-data",
+      "first_solved_at": "2026-12-04T18:29:57.513Z",
+      "last_pushed_at": "2026-12-04T18:29:57.513Z",
+      "language": "python",
+      "lines": 59
     }
   }
 }

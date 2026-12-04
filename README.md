@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 7 problems · 0 labs · 3 math · 0 intuition
+**11** solved · 8 problems · 0 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bayesian A/B Testing: Probability of Being Best and Expected Loss](https://www.deep-ml.com/problems/1457) | medium | 2026-12-04 | [solution](problems/1457-bayesian-a-b-testing-probability-of-being-best-and-expected-loss) |
 | [Bayesian Inference for Beta-Binomial Model](https://www.deep-ml.com/problems/213) | medium | 2026-12-04 | [solution](problems/0213-bayesian-inference-for-beta-binomial-model) |
 | [Calculate Statistical Power for Experiment Design](https://www.deep-ml.com/problems/296) | medium | 2026-12-04 | [solution](problems/0296-calculate-statistical-power-for-experiment-design) |
+| [CUPED: Variance Reduction with Pre-Experiment Data](https://www.deep-ml.com/problems/1469) | medium | 2026-12-04 | [solution](problems/1469-cuped-variance-reduction-with-pre-experiment-data) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-12-03 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Ranking Metrics: NDCG@k, MRR and MAP@k](https://www.deep-ml.com/problems/1408) | medium | 2026-12-04 | [solution](problems/1408-ranking-metrics-ndcg-k-mrr-and-map-k) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-03 | [solution](problems/0094-implement-multi-head-attention) |
