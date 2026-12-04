@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:10:32.190Z",
+  "generated_at": "2026-12-04T17:39:23.644Z",
   "items": {
     "problem:53": {
       "kind": "problem",
@@ -102,6 +102,17 @@
       "last_pushed_at": "2026-12-04T17:10:30.990Z",
       "language": "python",
       "lines": 46
+    },
+    "math:86": {
+      "kind": "math",
+      "id": "86",
+      "title": "Two-Sample Tests: Pooled t, Welch, and Paired",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/86",
+      "path": "math/0086-two-sample-tests-pooled-t-welch-and-paired",
+      "first_solved_at": "2026-12-04T17:39:22.829Z",
+      "last_pushed_at": "2026-12-04T17:39:22.829Z"
     }
   }
 }
